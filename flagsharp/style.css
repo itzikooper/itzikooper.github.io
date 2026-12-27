@@ -1,0 +1,73 @@
+:root {
+  color-scheme: dark light;
+  --bg: #141211;
+  --surface: #221e1b;
+  --text: #f6f1ec;
+  --muted: #c0b4aa;
+  --accent: #e3a27c;
+  --line: #37302b;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f5f4f3;
+    --surface: #ffffff;
+    --text: #1e1b19;
+    --muted: #565250;
+    --accent: #9a4a1c;
+    --line: #dbd9d7;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    16px/1.6 system-ui,
+    sans-serif;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+}
+h1 {
+  font-size: 30px;
+  line-height: 1.2;
+  margin: 0 0 4px;
+}
+h2 {
+  font-size: 20px;
+  margin: 36px 0 8px;
+}
+p,
+li,
+td {
+  color: var(--muted);
+}
+strong,
+th {
+  color: var(--text);
+}
+a {
+  color: var(--accent);
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 4px 16px;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 8px;
+}
